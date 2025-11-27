@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{margin-top: 100px;
+    background-color: white;
+}
+
+html, body {
+    height: 100%;
+}
+  .header {
+    background-color: #333; /* Темно-серый фон */
+    padding: 20px 0; /* Отступы сверху и снизу */
+    text-align: center; /* Выравнивание текста по центру */
+    position: fixed; /* Зафиксировать элемент */
+    top: 0; /* Расположить в верхней части окна */
+    width: 100%; /* Ширина на 100% */
+    z-index: 1000; /* Убедиться, что оно выше других элементов */
+}
+
+.nav .item {
+            color: white; /* Белый текст */
+            text-decoration: none; /* Убираем подчеркивание */
+            margin: 0 15px; /* Отступы между ссылками */
+        }
+
+        .nav .item:hover {
+            text-decoration: underline; /* Подчеркивание при наведении */
+        }
+h2 {
+            text-align: center;
+        }
+    
+       
+.container1 {
+        
+            text-align: center; /* Центрируем текст заголовка */
+            margin: 100px;
+        }
+h2{ margin: 20px;
+             text-align: center;
+        }
+.block {
+            display: inline-block; /* Размещаем карточки в одну строку */
+            width: 300px; /* Ширина карточки */
+            margin: 10px; /* Отступы между карточками */
+            vertical-align: top; /* Выравнивание карточек по верхнему краю */
+            border: 1px solid #ccc; /* Обводка карточек */
+            border-radius: 8px; /* Скругленные углы */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Тень для карточек */
+        }
+
+        .block img {
+            max-width: 300px; /* Чтобы изображение не выходило за границы карточки */
+            height: 300px; /* Соотношение сторон изображения */
+            border-radius: 5px; /* Скругление углов изображения */
+        }
+        .block:hover {
+            transform: scale(1.05); /* увеличение карточки при наведении */
+        }
+        h3 {
+            color:#2F4F4F; /* цвет заголовков */
+            margin: 10px 0;
+        }
+    
+        img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        p {margin: 15px 0;
+            color: #555;
+        }
+        
+.container2 {
+            display: flex; /* Используем флекс-контейнер для расположения элементов */
+            align-items: center; /* Центрируем элементы по вертикали */
+            justify-content: space-between; /* Размещаем элементы с расстоянием между ними */
+            max-width: 950px; /* Ограничиваем ширину контейнера */
+            margin: 0 auto; /* Центрируем контейнер по горизонтали */
+            padding: 20px; /* Добавляем внутренние отступы для красоты */
+            font-family: Arial, sans-serif; /* Задаем шрифт */
+             border: 1px solid #ccc; 
+             border-radius: 8px; /* Скругленные углы */
+             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+      
+
+        .text-column {
+            max-width: 60%; /* Задаем максимальную ширину для текстовой колонки */
+        }
+
+        img {
+            max-width: 300px; /* Ограничиваем максимальную ширину изображения */
+            height: auto; /* Поддерживаем пропорции изображения */
+            border-radius: 8px; /* Закругляем углы изображения */
+        }
+
+.container3 {
+        margin:150px;
+                  text-align: center; 
+         }
+
+.block2   {
+     display: flex; /* Используем Flexbox для расположения карточек в ряд */
+    justify-content: center; /* Центрируем карточки */
+    margin-top: 20px; /* Отступ сверху перед карточками */
+}
+
+ .card1, .card2, .card3 {
+  
+     border: 1px solid #ccc; 
+    background-color: #f9f9f9; /* Цвет фона карточки */
+    border-radius: 10px; /* Закругление углов карточки */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.10); /* Тень */
+    width: 300px; /* Ширина карточки */
+    margin: 5px; /* Отступы между карточками */
+    text-align: center; /* Выравнивание текста по левому краю */
+}
+
+ .card1 img, .card2 img, .card3 img {
+        width:50px; /* Ширина изображения */
+    border-top-left-radius: 10px; /* Закругление верхнего левого угла изображения */
+    border-top-right-radius: 10px; /* Закругление верхнего правого угла изображения */
+}
+
+.text {
+    text-align:center;
+    padding: 15px; /* Внутренние отступы текста */
+}
+
+.texth2 {
+    font-size: 20px; /* Размер заголовков */
+    margin: 10px 0; /* Отступы сверху и снизу заголовка */
+}
+
+.text p {
+    font-size: 14px; /* Размер текста */
+    color: #555; /* Цвет текста */
+}
+ .footer{
+    background-color: #333;
+    color:white;
+     text-align: center;        /* Выровнять текст по центру */
+    padding: 20px;            /* Отступы внутри футера */
+    width: 100%;              /* Ширина 100% для полного покрытия всего экрана */
+    bottom: 0;                /* Привязка к низу страницы (если нужно) */
+           
+ }
+
+
+@media (min-width: 300px) and (max-width: 1200px) {
+    /* Меню */
+
+    .header {
+        height: 200px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .nav a {
+        display: block;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+    }
+    /* Блок 1 */
+
+    .block1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .text-block1 {
+        font-size: 14px;
+    }
+    .container2 {
+        flex-direction: column;
+        align-items: center;
+    }
+  .text-column {
+         font-size: 14px;
+    }
+    /* карточки */
+    .block2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-text {
+        font-size: 16px;
+    }
+
+    .card {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+       
+    /* футер */
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+
